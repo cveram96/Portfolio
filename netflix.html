@@ -194,7 +194,7 @@
 
                 <!-- Finding 1 -->
 
-                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border-left: 4px solid var(--secondary);">
+                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border: 1px solid rgba(56, 189, 248, 0.28);">
 
                     <h3 style="color: var(--secondary-light); margin-bottom: 0.6rem;" data-i18n="nflx.find1.title">1. Format Distribution vs. Engagement Paradox</h3>
 
@@ -206,7 +206,7 @@
 
                 <!-- Finding 2 -->
 
-                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border-left: 4px solid var(--accent);">
+                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border: 1px solid rgba(245, 158, 11, 0.28);">
 
                     <h3 style="color: var(--accent-glow); margin-bottom: 0.6rem;" data-i18n="nflx.find2.title">2. Quality &amp; Rating Spread (Bell-Shaped Clustering)</h3>
 
@@ -218,7 +218,7 @@
 
                 <!-- Finding 3 -->
 
-                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border-left: 4px solid var(--primary-light);">
+                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border: 1px solid rgba(125, 211, 252, 0.28);">
 
                     <h3 style="color: var(--primary-light); margin-bottom: 0.6rem;" data-i18n="nflx.find3.title">3. International Expansion &amp; Regional Production Hubs</h3>
 
@@ -230,7 +230,7 @@
 
                 <!-- Finding 4 -->
 
-                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border-left: 4px solid var(--success);">
+                <div class="metric-card" style="padding: 1.3rem; background: rgba(255, 255, 255, 0.02); border-radius: 8px; border: 1px solid rgba(16, 185, 129, 0.28);">
 
                     <h3 style="color: var(--success); margin-bottom: 0.6rem;" data-i18n="nflx.find4.title">4. Catalog Modernity &amp; Originals Pivot</h3>
 
@@ -264,7 +264,7 @@
 
                 <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--card-border); border-radius: 8px; padding: 1.2rem;">
 
-                    <h3 style="color: var(--secondary); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m1_title">Catalog Volume &amp; Basic Aggregations</h3>
+                    <h3 style="color: var(--secondary-light); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m1_title">Catalog Volume &amp; Basic Aggregations</h3>
 
                     <p style="font-size: 0.9rem; color: var(--gray-muted); margin-bottom: 0.8rem;" data-i18n="nflx.dax.m1_desc">Core scalar aggregations computing distinct titles, total audience votes, and average ratings across active filter contexts.</p>
 
@@ -289,7 +289,7 @@ Avg Rating = AVERAGE(netflix_list[Rating])
 
                 <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--card-border); border-radius: 8px; padding: 1.2rem;">
 
-                    <h3 style="color: var(--secondary); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m2_title">Context-Filtered Segmentations (Movies vs. Television)</h3>
+                    <h3 style="color: var(--secondary-light); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m2_title">Context-Filtered Segmentations (Movies vs. Television)</h3>
 
                     <p style="font-size: 0.9rem; color: var(--gray-muted); margin-bottom: 0.8rem;" data-i18n="nflx.dax.m2_desc">Measures leveraging CALCULATE and FILTER to evaluate performance metrics independently across Movies and Television series.</p>
 
@@ -330,7 +330,7 @@ CALCULATE(
 
                 <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--card-border); border-radius: 8px; padding: 1.2rem;">
 
-                    <h3 style="color: var(--secondary); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m3_title">Dynamic KPI Labeling &amp; Engagement Ratios</h3>
+                    <h3 style="color: var(--secondary-light); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m3_title">Dynamic KPI Labeling &amp; Engagement Ratios</h3>
 
                     <p style="font-size: 0.9rem; color: var(--gray-muted); margin-bottom: 0.8rem;" data-i18n="nflx.dax.m3_desc">Composite string measures computing percentage of total votes and average Votes Per Title (VPT) with custom number formatting.</p>
 
@@ -355,7 +355,7 @@ RETURN "(" &amp; percentoftotal &amp; "%) | " &amp; votespertitle &amp; " VPT."<
 
                 <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--card-border); border-radius: 8px; padding: 1.2rem;">
 
-                    <h3 style="color: var(--secondary); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m4_title">Conditional Formatting &amp; Dynamic Color Palette</h3>
+                    <h3 style="color: var(--secondary-light); margin-bottom: 0.4rem;" data-i18n="nflx.dax.m4_title">Conditional Formatting &amp; Dynamic Color Palette</h3>
 
                     <p style="font-size: 0.9rem; color: var(--gray-muted); margin-bottom: 0.8rem;" data-i18n="nflx.dax.m4_desc">Hex color scale generators based on SWITCH(TRUE()) logic to dynamically shade visual elements from neutral grey to signature Netflix red (#E50914) with accessible font contrast.</p>
 
