@@ -14,13 +14,13 @@
   --purple:          #059669;
   
   /* --- Neutral Graphite & Charcoal Surface Palette --- */
-  --darker:          #0b0c0e;       /* Level 0: Deep Obsidian Graphite Canvas */
-  --dark:            #101216;       /* Level 0.5: Charcoal Slate */
-  --card-bg:         #13151a;       /* Level 1: Elevated Graphite Card Surface */
-  --card-bg-hover:   #191c22;
+  --darker:          #070809;       /* Level 0: Deep Obsidian Canvas */
+  --dark:            #0d0f12;       /* Level 0.5: Charcoal Base */
+  --card-bg:         #171b20;       /* Level 1: Elevated Graphite Card Surface */
+  --card-bg-hover:   #1d2228;
   --surface-well:    #0d0f12;       /* Level 2: Inner Nested Control Surface */
-  --card-border:     rgba(16, 185, 129, 0.16); /* Subtle Brass Technical Edge */
-  --card-border-hover: rgba(52, 211, 153, 0.42);
+  --card-border:     rgba(52, 211, 153, 0.22); /* Crisp Jade Edge */
+  --card-border-hover: rgba(52, 211, 153, 0.50);
 
   /* --- Text Hierarchy --- */
   --light:           #f5f3ef;       /* Warm Ivory White */
@@ -515,12 +515,12 @@ nav ul li a:active {
 }
 
 .project {
-  background: linear-gradient(168deg, #0e1422 0%, #090c15 100%);
+  background: linear-gradient(168deg, #171b20 0%, #111418 100%);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   padding: 1.35rem 1.35rem;
   border-radius: var(--border-radius);
-  box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.06) inset, 0 12px 28px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.08) inset, 0 14px 32px rgba(0, 0, 0, 0.72);
   transition: var(--transition);
   display: flex;
   flex-direction: column;
@@ -545,9 +545,9 @@ nav ul li a:active {
 
 .project:hover {
   transform: translateY(-2px);
-  box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.08) inset, 0 16px 36px -8px rgba(0, 0, 0, 0.85);
+  box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.10) inset, 0 18px 40px -8px rgba(0, 0, 0, 0.90);
   border-color: var(--card-border-hover);
-  background: linear-gradient(168deg, #171a20 0%, #111317 100%);
+  background: linear-gradient(168deg, #1d2228 0%, #15191e 100%);
 }
 
 .project:hover::before {
@@ -693,7 +693,7 @@ nav ul li a:active {
 
 /* ===== PROJECT-SINGLE & SECTION-BLOCK (DETAIL PAGES) ===== */
 .project-single, .section-block {
-  background: linear-gradient(168deg, #15181e 0%, #0d0f12 100%);
+  background: linear-gradient(168deg, #171b20 0%, #111418 100%);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   padding: 1.8rem 2.2rem;
