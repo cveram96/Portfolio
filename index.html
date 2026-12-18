@@ -45,7 +45,7 @@
     <meta name="twitter:image" content="https://raw.githubusercontent.com/cveram96/Portfolio/main/Files/images/portfolio_og_preview.png">
     <meta name="twitter:image:alt" content="Christian David Vera | Data Science & Machine Learning Portfolio">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="styles.css?v=3.10">
+    <link rel="stylesheet" href="styles.css?v=3.11">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Structured Data (Schema.org / JSON-LD) -->
@@ -127,7 +127,7 @@
             <div class="hero-subtitle" data-i18n="hero.subtitle">Data Scientist | Business Intelligence | Applied ML</div>
             
             <p class="hero-bio" data-i18n-html="hero.bio">
-                I started in Business Administration learning which questions drive profitability and operations, then completed an M.Sc. in Data Science to build the Python, SQL, and ML systems that answer them with evidence.
+                I like turning messy data into clear decisions&mdash;knowing when to trust a number, when a model beats a simple baseline, and when to say No-Go. Trained in Business Administration and M.Sc. in Data Science.
             </p>
 
             <div class="hero-highlights">
@@ -210,7 +210,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.parkvision">YOLOv8 &middot; Real-Time</span>
                 <h3 data-i18n="project.parkvision.title">ParkVision AI: Smart Parking Monitoring</h3>
-                <p data-i18n="project.parkvision.desc">Physical bay sensors are costly to install and maintain. This system turns existing CCTV/RTSP cameras into real-time occupancy telemetry using YOLOv8 and ByteTrack.</p>
+                <p data-i18n="project.parkvision.desc">Built end-to-end with YOLOv8, ByteTrack, FastAPI, and WebSockets to turn standard RTSP/CCTV feeds into live bay-occupancy tracking&mdash;no pavement sensors required.</p>
                 <div class="card-impact" data-i18n-html="impact.parkvision"><strong>Value:</strong> Replaces per-bay physical sensors with camera inference and surfaces peak hours for pricing &amp; turnover.</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="python">Python 3.10+</button>
@@ -229,7 +229,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.ab">-42.8% Variance</span>
                 <h3 data-i18n="project.ab.title">A/B Testing &amp; Experimental Design (CUPED)</h3>
-                <p data-i18n="project.ab.desc">Ship a redesign or stop it before it hurts conversion? A statistical testing suite that validates traffic splits (SRM) and cuts sample variance by 42.8% via CUPED.</p>
+                <p data-i18n="project.ab.desc">A null result can still save real money. This suite runs SRM traffic checks, rejects a losing redesign (p = 0.1899), and cuts variance 42.8% with CUPED.</p>
                 <div class="card-impact" data-i18n-html="impact.ab"><strong>Value:</strong> Cuts required sample size by ~42.7% to ship decisions faster and blocks conversion-hurting launches (No-Go).</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="ab-testing">A/B Testing</button>
@@ -248,7 +248,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.churn">ROC-AUC &middot; ROI Sim</span>
                 <h3 data-i18n="project.churn.title">Customer Churn &amp; Retention Economics</h3>
-                <p data-i18n="project.churn.desc">Predicting cancellations alone is not enough if retention promos cost more than the customer. This pipeline pairs ML risk scoring with a profit-maximizing cutoff simulator.</p>
+                <p data-i18n="project.churn.desc">A default 0.50 probability cutoff leaves money on the table. Pairs imbalanced classification (SMOTEENN) with an interactive net-profit threshold simulator.</p>
                 <div class="card-impact" data-i18n-html="impact.churn"><strong>Value:</strong> Replaces blanket discounts with ROI-targeted retention (+207.9% simulated ROI vs. 0.50 cutoff).</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="python">Python</button>
@@ -265,7 +265,7 @@
     <section id="analytics">
         <div class="category-header">
             <h2 class="category-title" data-i18n="analytics.title">Business Intelligence &amp; Core Analytics</h2>
-            <p class="category-subtitle" data-i18n="analytics.subtitle">Turning relational databases, BI models, and statistical forecasts into clear commercial actions.</p>
+            <p class="category-subtitle" data-i18n="analytics.subtitle">Relational SQL, executive BI, and statistical modeling with explicit diagnostic checks.</p>
         </div>
 
         <div class="projects projects-duo">
@@ -276,7 +276,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.netflix">Power BI Live</span>
                 <h3 data-i18n="project.netflix.title">Power BI &mdash; Netflix Global Catalog</h3>
-                <p data-i18n="project.netflix.desc">Streaming libraries scale fast, but volume rarely equals engagement. An interactive Power BI model comparing catalog mix, release trends, and audience ratings across markets.</p>
+                <p data-i18n="project.netflix.desc">Interactive Power BI report built around a star schema and custom DAX measures to contrast catalog volume against audience engagement across formats and markets.</p>
                 <div class="card-impact" data-i18n-html="impact.netflix"><strong>Value:</strong> Benchmarks catalog volume vs. viewer engagement by format and market to guide content investment.</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="power-bi">Power BI</button>
@@ -294,7 +294,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.sql">6 Production CTEs</span>
                 <h3 data-i18n="project.sql.title">SQL &mdash; Northwind Business Insights</h3>
-                <p data-i18n="project.sql.desc">Raw ERP tables hide stockout risks and fan-out reporting bugs. Structured SQLite queries with 6 production-style CTEs audit cohort retention, sales velocity, and inventory health.</p>
+                <p data-i18n="project.sql.desc">Six analytical CTE queries in SQLite focused on the bugs that break real BI reports: join fan-out, discount math, cohort retention, and low-stock risk.</p>
                 <div class="card-impact" data-i18n-html="impact.sql"><strong>Value:</strong> Flags stockout risk, tracks cohort retention, and prevents join fan-out errors in revenue reporting.</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="sql">SQL</button>
@@ -314,7 +314,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.arima">MAPE 3.68%</span>
                 <h3 data-i18n="project.arima.title">Time Series Forecasting (ARIMA)</h3>
-                <p data-i18n="project.arima.desc">Capacity planning fails when seasonal peaks are treated as noise. A Box-Jenkins workflow benchmarking classic ARIMA against seasonal SARIMA on 144 monthly observations.</p>
+                <p data-i18n="project.arima.desc">Benchmarks non-seasonal ARIMA against seasonal SARIMA via Box-Jenkins diagnostics (ADF, ACF/PACF) across 144 monthly passenger observations.</p>
                 <div class="card-impact" data-i18n-html="impact.arima"><strong>Value:</strong> Cuts forecast error by 61% vs. baseline (MAPE 3.68%) for lower-cost capacity and fleet planning.</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="arima">Time Series</button>
@@ -332,7 +332,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.seg">3 RFM Clusters</span>
                 <h3 data-i18n="project.segmentation.title">Customer Segmentation (K-Means)</h3>
-                <p data-i18n="project.segmentation.desc">Treating every buyer identically wastes acquisition and retention spend. Unsupervised RFM clustering groups customers by recency, frequency, and spend for targeted campaigns.</p>
+                <p data-i18n="project.segmentation.desc">Unsupervised RFM clustering validated with Elbow, Silhouette, and Davies-Bouldin&mdash;explicitly flagging why heavy monetary skew needs log1p scaling in production.</p>
                 <div class="card-impact" data-i18n-html="impact.seg"><strong>Value:</strong> Separates high-value, occasional, and inactive buyers so marketing budgets target each tier differently.</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="clustering">Clustering</button>
@@ -350,7 +350,7 @@
                 </div>
                 <span class="thumb-badge" data-i18n="badge.rlm">OLS &middot; Diagnostics</span>
                 <h3 data-i18n="project.regression.title">Housing Price Regression</h3>
-                <p data-i18n="project.regression.desc">Which economic and location factors actually drive residential valuations? A multivariate OLS model with feature engineering and full Gauss-Markov residual diagnostics.</p>
+                <p data-i18n="project.regression.desc">Multivariate OLS baseline on California housing with engineered features and full Gauss-Markov checks&mdash;showing honestly where linear assumptions break down.</p>
                 <div class="card-impact" data-i18n-html="impact.rlm"><strong>Value:</strong> Quantifies location and income drivers of housing value to support pricing and market valuation.</div>
                 <div class="card-tags">
                     <button type="button" class="card-tag" data-tech="regression">Regression</button>
@@ -360,6 +360,34 @@
                 </div>
                 <a href="RLM.html" data-i18n-html="project.regression.btn">View Model &rarr;</a>
             </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: ANALYTICAL PRINCIPLES -->
+    <section class="principles-section" id="principles">
+        <div class="category-header" style="padding: 0;">
+            <h2 class="category-title" data-i18n="principles.title">How I Approach Data Problems</h2>
+            <p class="category-subtitle" data-i18n="principles.subtitle">Three habits that show up across every project above.</p>
+        </div>
+        <div class="principles-grid">
+            <article class="principle-card">
+                <span class="principle-tag" data-i18n="principles.p1.tag">01 &middot; EVIDENCE FIRST</span>
+                <h3 data-i18n="principles.p1.title">A Null Result Is a Valid Decision</h3>
+                <p data-i18n="principles.p1.desc">Before pushing a feature or model live, I check traffic balance (SRM), baseline variance, and statistical power&mdash;so we ship real gains and stop losing changes early.</p>
+                <a href="ab_testing.html" class="principle-link" data-i18n-html="principles.p1.link">See A/B Testing (No-Go) &rarr;</a>
+            </article>
+            <article class="principle-card">
+                <span class="principle-tag" data-i18n="principles.p2.tag">02 &middot; UNIT ECONOMICS</span>
+                <h3 data-i18n="principles.p2.title">Optimize Decisions, Not Just Accuracy</h3>
+                <p data-i18n="principles.p2.desc">Higher ROC-AUC does not guarantee positive ROI. I tie model cutoffs directly to campaign costs, margins, and false-positive penalties.</p>
+                <a href="churn.html" class="principle-link" data-i18n-html="principles.p2.link">See Churn ROI Simulator &rarr;</a>
+            </article>
+            <article class="principle-card">
+                <span class="principle-tag" data-i18n="principles.p3.tag">03 &middot; DATA INTEGRITY</span>
+                <h3 data-i18n="principles.p3.title">Expose Assumptions &amp; Failure Modes</h3>
+                <p data-i18n="principles.p3.desc">Every notebook and dashboard carries silent traps&mdash;join fan-out, unscaled outliers, or camera glare. I document them upfront before production.</p>
+                <a href="SQL_Northwind.html" class="principle-link" data-i18n-html="principles.p3.link">See SQL Fan-Out Audit &rarr;</a>
+            </article>
         </div>
     </section>
 
@@ -380,6 +408,9 @@
                 <a href="contacto.html" class="footer-btn footer-btn-contact" data-i18n="footer.contact">
                     Contact
                 </a>
+                <button type="button" id="copyEmailBtn" class="footer-btn footer-btn-copy" data-email="verachristian4@gmail.com" data-i18n="footer.copy_email">
+                    Copy Email
+                </button>
             </div>
         </div>
     </footer>
@@ -410,8 +441,8 @@
     </div>
 
     <!-- Multilingual i18n & Interactive Portfolio Controller -->
-    <script src="translations.js?v=3.10"></script>
-    <script src="i18n.js?v=3.10"></script>
+    <script src="translations.js?v=3.11"></script>
+    <script src="i18n.js?v=3.11"></script>
 
     <!-- Interactive Category, Tech Tag, Architecture & Ctrl+K Controller -->
     <script>
@@ -718,6 +749,34 @@
           card.addEventListener('mouseenter', () => { img.src = hoverSrc; });
           card.addEventListener('mouseleave', () => { img.src = primarySrc; });
         });
+
+        // One-click Copy Email button in footer
+        const copyEmailBtn = document.getElementById('copyEmailBtn');
+        if (copyEmailBtn) {
+          copyEmailBtn.addEventListener('click', () => {
+            const email = copyEmailBtn.getAttribute('data-email');
+            const isEs = getLang() === 'es';
+            const showCopied = () => {
+              copyEmailBtn.classList.add('copied');
+              copyEmailBtn.textContent = isEs ? '¡Correo Copiado!' : 'Email Copied!';
+              setTimeout(() => {
+                copyEmailBtn.classList.remove('copied');
+                copyEmailBtn.textContent = isEs ? 'Copiar Correo' : 'Copy Email';
+              }, 2000);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(email).then(showCopied).catch(showCopied);
+            } else {
+              const tmp = document.createElement('textarea');
+              tmp.value = email;
+              document.body.appendChild(tmp);
+              tmp.select();
+              document.execCommand('copy');
+              document.body.removeChild(tmp);
+              showCopied();
+            }
+          });
+        }
 
         applyFilters(false);
       })();
