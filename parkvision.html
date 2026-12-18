@@ -1188,6 +1188,18 @@ python app/main.py --source "rtsp://admin:pass@192.168.1.100:554/stream1" --devi
 
 
 
+    <!-- Production Assumptions & Limitations Section -->
+    <div class="container">
+        <div class="section-block">
+            <h2 data-i18n="pv.lim.title">Production Assumptions &amp; Limitations</h2>
+            <ul>
+                <li data-i18n-html="pv.lim.li1"><strong>Lighting &amp; Weather:</strong> Glare, rain, fog, and low-light IR noise can degrade YOLOv8 confidence; production deployments require scene-specific fine-tuning and confidence-threshold calibration.</li>
+                <li data-i18n-html="pv.lim.li2"><strong>Camera Occlusion &amp; Fixed Geometry:</strong> Low camera angles where tall vehicles occlude adjacent bays reduce IoU accuracy; calibrated polygon coordinates assume a fixed camera mount.</li>
+                <li data-i18n-html="pv.lim.li3"><strong>Stream Reliability &amp; Privacy:</strong> RTSP packet drops require reconnection watchdogs, and public-facing cameras must enforce frame-retention policies and edge-only inference for privacy compliance.</li>
+            </ul>
+        </div>
+    </div>
+
     <!-- Project Files Section -->
 
 

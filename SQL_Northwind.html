@@ -2884,6 +2884,18 @@ GROUP BY c.Id;</code></pre>
 
 
 
+    <!-- Production Assumptions & Limitations Section -->
+    <div class="container">
+        <div class="section-block">
+            <h2 data-i18n="sql.lim.title">Production Assumptions &amp; Limitations</h2>
+            <ul>
+                <li data-i18n-html="sql.lim.li1"><strong>Single-Writer Concurrency (SQLite):</strong> SQLite suits embedded analytics and reproducible audits, whereas high-concurrency enterprise workloads require PostgreSQL, Snowflake, or BigQuery.</li>
+                <li data-i18n-html="sql.lim.li2"><strong>Static Schema &amp; Currency Assumptions:</strong> Historical Northwind tables omit multi-currency FX conversion, tax jurisdictions, and partial-shipment returns needed in live ERP reporting.</li>
+                <li data-i18n-html="sql.lim.li3"><strong>Incremental Materialization:</strong> Full-table CTE scans work at thousands of rows, but production scale requires indexed materialized views or dbt incremental models.</li>
+            </ul>
+        </div>
+    </div>
+
     <div class="container">
 
 

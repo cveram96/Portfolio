@@ -1082,6 +1082,18 @@
 
 
 
+    <!-- Production Assumptions & Limitations Section -->
+    <div class="container">
+        <div class="section-block">
+            <h2 data-i18n="seg.lim.title">Production Assumptions &amp; Limitations</h2>
+            <ul>
+                <li data-i18n-html="seg.lim.li1"><strong>Outlier Sensitivity &amp; Scaling:</strong> Monetary spend exhibits heavy right skewness; production pipelines must apply log transforms (log1p) before scaling so extreme buyers do not distort Euclidean distances.</li>
+                <li data-i18n-html="seg.lim.li2"><strong>Static RFM Snapshot &amp; Drift:</strong> Customer behavior evolves over seasons; production deployment requires scheduled re-clustering and migration tracking between segments.</li>
+                <li data-i18n-html="seg.lim.li3"><strong>Revenue vs. Margin Blindness:</strong> RFM captures gross spend rather than net contribution margin or product-return rates, which should be joined before setting discount caps.</li>
+            </ul>
+        </div>
+    </div>
+
     <div class="container">
 
 

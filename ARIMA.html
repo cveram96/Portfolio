@@ -1298,18 +1298,21 @@
 
 
 
-    <!-- Project files section -->
-
-
-
+    <!-- Production Assumptions & Limitations Section -->
     <div class="container">
+        <div class="section-block">
+            <h2 data-i18n="arima.lim.title">Production Assumptions &amp; Limitations</h2>
+            <ul>
+                <li data-i18n-html="arima.lim.li1"><strong>Univariate Horizon Limit:</strong> SARIMA relies strictly on past demand and cannot anticipate exogenous shocks (fuel spikes, macroeconomic shifts, or route disruptions) without ARIMAX covariates.</li>
+                <li data-i18n-html="arima.lim.li2"><strong>Structural Break Sensitivity:</strong> Long-term regime shifts break constant seasonal amplitude assumptions, requiring rolling backtesting and scheduled model retraining.</li>
+                <li data-i18n-html="arima.lim.li3"><strong>Confidence Interval Widening:</strong> Forecast uncertainty compounds rapidly beyond 12 months, making quarterly re-estimation essential for operational capacity planning.</li>
+            </ul>
+        </div>
+    </div>
 
-
-
+    <!-- Project files section -->
+    <div class="container">
         <div class="project-single">
-
-
-
             <h3 data-i18n="arima.repo.title">Project Files</h3>
 
 
