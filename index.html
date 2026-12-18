@@ -495,7 +495,13 @@
             p.classList.toggle('active', Boolean(isMatch));
           });
 
-          // Toggle section headers if all projects in that section are hidden
+          // Toggle section headers and single-result horizontal showcase layout
+          document.querySelectorAll('.projects').forEach(grid => {
+            const visibleInGrid = grid.querySelectorAll('.project:not(.filtered-out)');
+            grid.style.display = visibleInGrid.length > 0 ? 'grid' : 'none';
+            grid.classList.toggle('single-result', visibleInGrid.length === 1);
+          });
+
           document.querySelectorAll('section#featured, section#analytics').forEach(sec => {
             const visibleCards = sec.querySelectorAll('.project:not(.filtered-out)');
             sec.style.display = visibleCards.length > 0 ? 'block' : 'none';

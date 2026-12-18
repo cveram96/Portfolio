@@ -2103,6 +2103,55 @@ footer {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
 }
 
+/* ===== SINGLE VISIBLE PROJECT HORIZONTAL SHOWCASE ===== */
+@media (min-width: 769px) {
+  .projects.single-result {
+    grid-template-columns: 1fr;
+  }
+
+  .projects.single-result .project {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    column-gap: 1.85rem;
+    row-gap: 0.55rem;
+    align-items: start;
+    text-align: left;
+    padding: 1.5rem 1.75rem;
+  }
+
+  .projects.single-result .project-thumb {
+    grid-column: 1;
+    grid-row: 1 / span 6;
+    height: 100%;
+    min-height: 250px;
+    margin-bottom: 0;
+  }
+
+  .projects.single-result .thumb-badge {
+    grid-column: 2;
+    justify-self: start;
+    margin: 0 0 0.15rem 0;
+  }
+
+  .projects.single-result .project h3,
+  .projects.single-result .project p,
+  .projects.single-result .card-impact,
+  .projects.single-result .card-tags,
+  .projects.single-result .project > a {
+    grid-column: 2;
+    justify-self: start;
+    margin-bottom: 0.2rem;
+  }
+
+  .projects.single-result .card-tags {
+    justify-content: flex-start;
+  }
+
+  .projects.single-result .project > a {
+    margin-top: 0.35rem;
+  }
+}
+
 /* ===== INTERACTIVE 4-PILLAR ARCHITECTURE STRIP ===== */
 .arch-pillars {
   display: grid;
