@@ -57,7 +57,10 @@
 
 
 /* ===== ACCESSIBILITY: FOCUS INDICATOR & REDUCED MOTION (WCAG 2.1 AA) ===== */
-:focus,
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
 :focus-visible {
   outline: 2px solid #34d399 !important;
   outline-offset: 2px !important;
@@ -618,7 +621,6 @@ nav ul li a:active {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
 }
 
-.project a:focus,
 .project a:focus-visible {
   outline: 2px solid #34d399 !important;
   outline-offset: 2px !important;
@@ -1807,7 +1809,6 @@ footer {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
-.filter-btn:focus,
 .filter-btn:focus-visible {
   outline: 2px solid #34d399 !important;
   outline-offset: 2px !important;
