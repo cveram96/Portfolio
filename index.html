@@ -108,118 +108,32 @@
 
     <main id="main-content">
 
-    <!-- Modern Editorial 2-Column Hero Section -->
+    <!-- Modern Hero Section -->
     <header class="container hero-container">
         <div class="hero-profile">
-            <div class="hero-grid">
-                <div class="hero-left">
-                    <div class="hero-identity-row">
-                        <div class="hero-avatar-wrapper">
-                            <div class="hero-avatar-inner">
-                                <img src="Files/images/christian_vera.jpg" alt="Christian David Vera Mendivelso" class="hero-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" width="400" height="400">
-                                <div class="hero-avatar-initials" style="display: none;">CV</div>
-                            </div>
-                            <span class="avatar-status-badge" aria-label="Available for opportunities" role="status"></span>
-                        </div>
-                        <div class="availability-badge">
-                            <span class="pulse-dot" aria-hidden="true"></span>
-                            <span data-i18n="hero.availability">Available for Data Science &amp; AI Opportunities</span>
-                        </div>
-                    </div>
-
-                    <h1 data-i18n-html="hero.title">Christian David Vera &bull; Data Science &amp; Machine Learning Engineer</h1>
-                    <div class="hero-subtitle" data-i18n="hero.subtitle">Data Scientist | Data Analytics | Business Intelligence</div>
-                    
-                    <p class="hero-bio" data-i18n-html="hero.bio">
-                        Data Scientist with a background in Business Administration and Data Science, focused on Python, SQL, Machine Learning, experimentation, and Business Intelligence. I build data-driven solutions that connect analytical methods with business problems.
-                    </p>
-
-                    <div class="hero-highlights">
-                        <span class="hero-pill" data-i18n="hero.pill1">M.Sc. in Data Science &bull; Pontificia Universidad Javeriana</span>
-                        <span class="hero-pill" data-i18n="hero.pill2">Business Administration &bull; Universidad Nacional de Colombia</span>
-                        <span class="hero-pill" data-i18n="hero.pill3">Bogot&aacute;, Colombia &bull; Remote Available</span>
-                    </div>
-
-                    <div class="hero-actions">
-                        <a href="#featured" class="btn-hero btn-primary-gradient">
-                            <span data-i18n="hero.btn.explore">Explore Featured Projects</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/christianveram/" target="_blank" rel="noopener noreferrer" class="btn-hero btn-secondary-dark">
-                            <span data-i18n="hero.btn.linkedin">LinkedIn</span>
-                        </a>
-                        <a href="https://github.com/cveram96" target="_blank" rel="noopener noreferrer" class="btn-hero btn-secondary-dark">
-                            <span data-i18n="hero.btn.github">GitHub</span>
-                        </a>
-                        <a href="contacto.html" class="btn-hero btn-secondary-dark">
-                            <span data-i18n="hero.btn.contact">Contact Details</span>
-                        </a>
-                    </div>
+            <div class="hero-avatar-wrapper">
+                <div class="hero-avatar-inner">
+                    <img src="Files/images/christian_vera.jpg" alt="Christian David Vera Mendivelso" class="hero-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" width="400" height="400">
+                    <div class="hero-avatar-initials" style="display: none;">CV</div>
                 </div>
+                <span class="avatar-status-badge" aria-label="Available for opportunities" role="status"></span>
+            </div>
+            <div class="availability-badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span data-i18n="hero.availability">Available for Data Science &amp; AI Opportunities</span>
+            </div>
 
-                <!-- Interactive System Spotlight Widget (Right Column) -->
-                <div class="hero-spotlight" id="heroSpotlight">
-                    <div class="spotlight-header">
-                        <span class="spotlight-eyebrow" data-i18n="spotlight.eyebrow">INTERACTIVE SYSTEM PREVIEW</span>
-                        <div class="spotlight-tabs" role="tablist" aria-label="Featured system preview">
-                            <button type="button" class="spotlight-tab active" data-spotlight-tab="pv" data-i18n="spotlight.tab.pv">ParkVision AI</button>
-                            <button type="button" class="spotlight-tab" data-spotlight-tab="cuped" data-i18n="spotlight.tab.cuped">CUPED Lab</button>
-                            <button type="button" class="spotlight-tab" data-spotlight-tab="churn" data-i18n="spotlight.tab.churn">Churn ROI</button>
-                        </div>
-                    </div>
+            <h1 data-i18n-html="hero.title">Christian David Vera &bull; Data Science &amp; Machine Learning Engineer</h1>
+            <div class="hero-subtitle" data-i18n="hero.subtitle">Data Scientist | Data Analytics | Business Intelligence</div>
+            
+            <p class="hero-bio" data-i18n-html="hero.bio">
+                Data Scientist with a background in Business Administration and Data Science, focused on Python, SQL, Machine Learning, experimentation, and Business Intelligence. I build data-driven solutions that connect analytical methods with business problems.
+            </p>
 
-                    <!-- Tab 1: ParkVision -->
-                    <div class="spotlight-pane active" data-spotlight-pane="pv">
-                        <div class="spotlight-media">
-                            <img src="Files/images/parkvision/parkvision_live_monitor.png" alt="ParkVision AI real-time detection" width="1920" height="1080">
-                        </div>
-                        <p class="spotlight-caption" data-i18n="spotlight.pv.caption">Real-time YOLOv8 + ByteTrack bay occupancy inference over RTSP/CCTV streams.</p>
-                        <a href="parkvision.html" class="spotlight-cta" data-i18n-html="spotlight.pv.cta">Open ParkVision System &rarr;</a>
-                    </div>
-
-                    <!-- Tab 2: Live CUPED Mini-Simulator -->
-                    <div class="spotlight-pane" data-spotlight-pane="cuped">
-                        <div class="spotlight-slider-box">
-                            <div class="spotlight-slider-top">
-                                <label for="heroCupedRho" data-i18n-html="spotlight.cuped.label">Pre-experiment correlation (&rho;)</label>
-                                <span class="spotlight-slider-val" id="heroCupedRhoVal">&rho; = 0.65</span>
-                            </div>
-                            <input type="range" id="heroCupedRho" class="range-slider" min="0.20" max="0.85" step="0.05" value="0.65" aria-label="Pre-experiment correlation">
-                            <div class="spotlight-kpis">
-                                <div class="spotlight-kpi">
-                                    <div class="spotlight-kpi-num" id="heroCupedVar">-42.3%</div>
-                                    <div class="spotlight-kpi-lbl" data-i18n="spotlight.cuped.var">Variance Drop</div>
-                                </div>
-                                <div class="spotlight-kpi">
-                                    <div class="spotlight-kpi-num" id="heroCupedDays">11.8d</div>
-                                    <div class="spotlight-kpi-lbl" data-i18n="spotlight.cuped.days">Days Saved (28d test)</div>
-                                </div>
-                            </div>
-                        </div>
-                        <a href="ab_testing.html" class="spotlight-cta" data-i18n-html="spotlight.cuped.cta">Open Full Simulator &rarr;</a>
-                    </div>
-
-                    <!-- Tab 3: Live Churn ROI Mini-Simulator -->
-                    <div class="spotlight-pane" data-spotlight-pane="churn">
-                        <div class="spotlight-slider-box">
-                            <div class="spotlight-slider-top">
-                                <label for="heroChurnCutoff" data-i18n="spotlight.churn.label">Decision cutoff (p)</label>
-                                <span class="spotlight-slider-val" id="heroChurnCutoffVal">p &ge; 0.35</span>
-                            </div>
-                            <input type="range" id="heroChurnCutoff" class="range-slider" min="0.20" max="0.75" step="0.05" value="0.35" aria-label="Churn decision cutoff">
-                            <div class="spotlight-kpis">
-                                <div class="spotlight-kpi">
-                                    <div class="spotlight-kpi-num" id="heroChurnProfit">+$95.6k</div>
-                                    <div class="spotlight-kpi-lbl" data-i18n="spotlight.churn.profit">Sim. Net Profit</div>
-                                </div>
-                                <div class="spotlight-kpi">
-                                    <div class="spotlight-kpi-num" id="heroChurnRoi">207.9%</div>
-                                    <div class="spotlight-kpi-lbl" data-i18n="spotlight.churn.roi">Campaign ROI</div>
-                                </div>
-                            </div>
-                        </div>
-                        <a href="churn.html" class="spotlight-cta" data-i18n-html="spotlight.churn.cta">Open ROI Calculator &rarr;</a>
-                    </div>
-                </div>
+            <div class="hero-highlights">
+                <span class="hero-pill" data-i18n="hero.pill1">M.Sc. in Data Science &bull; Pontificia Universidad Javeriana</span>
+                <span class="hero-pill" data-i18n="hero.pill2">Business Administration &bull; Universidad Nacional de Colombia</span>
+                <span class="hero-pill" data-i18n="hero.pill3">Bogot&aacute;, Colombia &bull; Remote Available</span>
             </div>
 
             <!-- Interactive 4-Pillar Architecture Strip -->
@@ -244,6 +158,21 @@
                     <span class="arch-pillar-title"><span data-i18n="arch.p4.title">Forecasting &amp; RFM</span><span aria-hidden="true">&rarr;</span></span>
                     <span class="arch-pillar-stack" data-i18n="arch.p4.stack">SARIMA &middot; K-Means &middot; OLS</span>
                 </button>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#featured" class="btn-hero btn-primary-gradient">
+                    <span data-i18n="hero.btn.explore">Explore Featured Projects</span>
+                </a>
+                <a href="https://www.linkedin.com/in/christianveram/" target="_blank" rel="noopener noreferrer" class="btn-hero btn-secondary-dark">
+                    <span data-i18n="hero.btn.linkedin">LinkedIn</span>
+                </a>
+                <a href="https://github.com/cveram96" target="_blank" rel="noopener noreferrer" class="btn-hero btn-secondary-dark">
+                    <span data-i18n="hero.btn.github">GitHub</span>
+                </a>
+                <a href="contacto.html" class="btn-hero btn-secondary-dark">
+                    <span data-i18n="hero.btn.contact">Contact Details</span>
+                </a>
             </div>
         </div>
     </header>
@@ -773,52 +702,6 @@
             closePalette();
           }
         });
-
-        // ===== HERO INTERACTIVE SPOTLIGHT WIDGET =====
-        const spotlightTabs = document.querySelectorAll('.spotlight-tab[data-spotlight-tab]');
-        const spotlightPanes = document.querySelectorAll('.spotlight-pane[data-spotlight-pane]');
-        spotlightTabs.forEach(tab => {
-          tab.addEventListener('click', () => {
-            const target = tab.getAttribute('data-spotlight-tab');
-            spotlightTabs.forEach(t => t.classList.toggle('active', t === tab));
-            spotlightPanes.forEach(p => p.classList.toggle('active', p.getAttribute('data-spotlight-pane') === target));
-          });
-        });
-
-        const cupedSlider = document.getElementById('heroCupedRho');
-        const cupedRhoVal = document.getElementById('heroCupedRhoVal');
-        const cupedVarEl = document.getElementById('heroCupedVar');
-        const cupedDaysEl = document.getElementById('heroCupedDays');
-        if (cupedSlider) {
-          const updateCuped = () => {
-            const rho = parseFloat(cupedSlider.value);
-            const drop = rho * rho;
-            const days = 28 * drop;
-            if (cupedRhoVal) cupedRhoVal.textContent = `ρ = ${rho.toFixed(2)}`;
-            if (cupedVarEl) cupedVarEl.textContent = `-${(drop * 100).toFixed(1)}%`;
-            if (cupedDaysEl) cupedDaysEl.textContent = `${days.toFixed(1)}d`;
-          };
-          cupedSlider.addEventListener('input', updateCuped);
-          updateCuped();
-        }
-
-        const churnSlider = document.getElementById('heroChurnCutoff');
-        const churnVal = document.getElementById('heroChurnCutoffVal');
-        const churnProfitEl = document.getElementById('heroChurnProfit');
-        const churnRoiEl = document.getElementById('heroChurnRoi');
-        if (churnSlider) {
-          const updateChurn = () => {
-            const p = parseFloat(churnSlider.value);
-            const dist = Math.abs(p - 0.35);
-            const profit = Math.max(12.4, 95.6 - dist * 165);
-            const roi = Math.max(48.0, 207.9 - dist * 290);
-            if (churnVal) churnVal.textContent = `p ≥ ${p.toFixed(2)}`;
-            if (churnProfitEl) churnProfitEl.textContent = `+$${profit.toFixed(1)}k`;
-            if (churnRoiEl) churnRoiEl.textContent = `${roi.toFixed(1)}%`;
-          };
-          churnSlider.addEventListener('input', updateChurn);
-          updateChurn();
-        }
 
         // Hover image swap for cards with secondary preview
         projects.forEach(card => {
